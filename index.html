@@ -160,18 +160,20 @@
             </div>
         </div>
         
-        <div id="page-preview" class="hidden flex-col items-center justify-center min-h-screen p-4 text-center relative">
-            <div class="absolute top-8 left-8 text-4xl font-cursive cursor-pointer hover:text-[var(--primary-accent)] transition-colors" onclick="resetApp()">BloomPost</div>
-            <h1 class="text-5xl text-[#3A3A3A] font-cursive mb-2">Your bouquet is ready!</h1>
-             <p class="text-lg text-gray-500 mb-8">Take a screenshot to share your creation.</p>
-            <div id="preview-bouquet-display" class="relative w-80 h-80 md:w-96 md:h-96 mb-8 flex items-center justify-center"></div>
-            <div id="preview-message-card" class="w-full max-w-lg p-8 bg-white/80 rounded-2xl shadow-2xl backdrop-blur-sm border border-white/50">
-                <h2 id="preview-recipient-name" class="text-5xl font-cursive text-gray-700 mb-4"></h2>
-                <p id="preview-message-text" class="text-lg text-gray-800 leading-relaxed whitespace-pre-wrap font-light"></p>
-                <p class="text-right mt-8 text-3xl font-cursive text-gray-500">Sincerely,</p>
-                <p id="preview-sender-name" class="text-right text-4xl font-cursive text-gray-700"></p>
+        <div id="page-preview" class="hidden flex items-center justify-center min-h-screen p-4 text-center relative">
+            <div class="w-full max-w-xl">
+                <div class="absolute top-8 left-8 text-4xl font-cursive cursor-pointer hover:text-[var(--primary-accent)] transition-colors" onclick="resetApp()">BloomPost</div>
+                <h1 class="text-5xl text-[#3A3A3A] font-cursive mb-2">Your bouquet is ready!</h1>
+                <p class="text-lg text-gray-500 mb-8">Take a screenshot to share your creation.</p>
+                <div id="preview-bouquet-display" class="relative w-80 h-80 md:w-96 md:h-96 mb-8 flex items-center justify-center mx-auto"></div>
+                <div id="preview-message-card" class="w-full max-w-lg p-8 bg-white/80 rounded-2xl shadow-2xl backdrop-blur-sm border border-white/50 mx-auto">
+                    <h2 id="preview-recipient-name" class="text-5xl font-cursive text-gray-700 mb-4"></h2>
+                    <p id="preview-message-text" class="text-lg text-gray-800 leading-relaxed whitespace-pre-wrap font-light"></p>
+                    <p class="text-right mt-8 text-3xl font-cursive text-gray-500">Sincerely,</p>
+                    <p id="preview-sender-name" class="text-right text-4xl font-cursive text-gray-700"></p>
+                </div>
+                <button onclick="resetApp()" class="mt-8 btn btn-secondary">Create Another</button>
             </div>
-             <button onclick="resetApp()" class="mt-8 btn btn-secondary">Create Another</button>
         </div>
 
         <div id="page-garden" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 fade-in">
