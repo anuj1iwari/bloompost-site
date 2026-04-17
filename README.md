@@ -1,53 +1,50 @@
-BloomPost 🌸 - Digital Bouquet, Real Emotions
-BloomPost is a beautiful and interactive web application that allows users to create customized digital bouquets for their loved ones. This project offers a creative way to express emotions through a digital medium.
+<div align="center">
 
-✨ Features
-Dual Modes: Choose between a 'Vibrant Color' or a 'Classic Black & White' theme for your bouquet.
+<img src="https://i.ibb.co/hJKpWYRZ/Screenshot-2026-04-17-125346.png" alt="BloomPost Banner" width="100%">
 
-Interactive Selection: Pick between 4 to 8 unique blooms from a curated collection of beautiful flowers.
+</div>
 
-Smart Arrangement: Every bouquet is unique! The app generates a randomized layout, which you can refresh using the "Try a New Arrangement" button.
+# **🌸 BloomPost**
 
-Custom Wrappers: Enhance your bouquet with three premium wrapper styles: Natural, Elegant, or Artistic.
+*"Digital Bouquet, Real Emotions."*
 
-Personalized Message: A dedicated space to add the recipient's name and a heartfelt, custom message.
+**BloomPost** is a beautiful and interactive web application that allows users to create customized digital bouquets for their loved ones. It offers a creative and heartfelt way to express emotions through a modern digital medium, blending elegant design with personalized storytelling.
 
-Garden View: Explore the "Garden" section to view all available flowers along with their symbolic meanings and quotes.
+## **✨ Key Features**
 
-Responsive Design: Optimized for a seamless experience across mobile, tablet, and desktop devices.
+* **Dual Aesthetic Modes**: Choose between a 'Vibrant Color' palette or a 'Classic Black & White' theme for your floral creation.  
+* **Interactive Selection**: Hand-pick between 4 to 8 unique blooms from a curated collection of high-quality floral assets.  
+* **Smart Arrangement Engine**: Every bouquet is procedurally unique. The app generates randomized layouts which can be instantly refreshed using the "Try a New Arrangement" feature.  
+* **Premium Wrappers**: Enhance your composition with three distinct wrapper styles: **Natural**, **Elegant**, or **Artistic**.  
+* **Personalized Messaging**: A dedicated space to craft heartfelt notes, including the recipient's name and your custom message.  
+* **The Garden View**: Explore the symbolic meanings and inspiring quotes associated with every available flower in the collection.  
+* **Responsive Design**: Fully optimized for a seamless experience across mobile, tablet, and desktop devices.
 
-🛠️ Tech Stack
-Frontend: HTML5, Tailwind CSS
+## **🛠️ Tech Stack**
 
-Typography: Google Fonts (Dancing Script for cursive accents, Montserrat for clean readability)
+* **Frontend**: HTML5 & Tailwind CSS  
+* **Typography**: Google Fonts (*Dancing Script* for cursive accents, *Montserrat* for clean readability)  
+* **Core Logic**: Vanilla JavaScript (ES6+)  
+* **Animations**: Custom CSS Keyframes for fluid fade-ins and floating floral effects.
 
-Logic: Vanilla JavaScript (ES6+)
+## **🚀 How to Use**
 
-Animations: Custom CSS Keyframes (Fade-in effects, floating flower animations)
+1. **Initialize**: On the landing page, select your preferred aesthetic (Color or B\&W).  
+2. **Select Blooms**: Choose 4 to 8 flowers. Hover over any bloom to read its unique symbolic quote.  
+3. **Customize**: Pick your wrapper and shuffle the arrangement until the composition feels perfect.  
+4. **Craft Message**: Enter the recipient's details and your personalized message.  
+5. **Finalize**: Preview your creation and capture a screenshot to share your digital bouquet with the world.
 
-🚀 How to Use
-Start: On the landing page, select either "Build a Bouquet" (Color) or "Build in Black & White."
+## **📂 Project Structure**
 
-Select: Choose 4 to 8 flowers. Hover over any flower to read an inspiring quote related to it.
+This is a high-performance **Single File Application**, featuring:
 
-Customize: Select your preferred wrapper and rearrange the flowers until the composition looks perfect.
+* Streamlined styling via Tailwind CSS and optimized internal CSS.  
+* Centralized data handling and interactive logic within the \<script\> section.  
+* Asset management using optimized external hosted links for fast load times.
 
-Message: Enter the recipient's name, your message, and your name.
+## **📜 License**
 
-Preview: View your final creation and take a screenshot to share the bouquet with your friends or family!
+This project is licensed under the **MIT License**.
 
-📂 Project Structure
-This is a Single File Application, containing:
-
-All styling via Tailwind CSS and internal <style> tags.
-
-Core logic and data handling within the <script> section.
-
-Assets (Images) loaded via external hosted links.
-
-👨‍💻 Developer
-Made with ❤️ by Anuj Tiwari
-
-LinkedIn Profile
-
-Note: This project is designed for screenshot-sharing, allowing you to instantly send your creative gift through any messaging platform.
+**Designed and Built with ❤️ by [Anuj Tiwari](https://anujtiwari.vercel.app/)**
